@@ -1,0 +1,1 @@
+Creator Campaign Assistant — a small web app that generates content ideas, hooks, captions, hashtags and simple brand campaign plans. It uses TensorPass AI Connect, so the ideas come from the user's own connected AI account. Built with vanilla JavaScript and Vite. I built this with AI assistance while learning JavaScript.
